@@ -123,7 +123,7 @@ the salary range filters is sent as an array were index 0 represents the minimum
 *  view a specific job
 
 ###  **protected APIs** 
-these are only accessible to the employer and  because this application lacks Authentication and authorisation methods the emplyerID will be sent with request query and will be verified by a middleware `verifyOwnership.js`
+these are only accessible to the employer and  done through using JWT authorisation as  a middleware `verifyOwnership.js`
 *  update a specific job
 *  delete a specific job 
 *  create a new job post 
